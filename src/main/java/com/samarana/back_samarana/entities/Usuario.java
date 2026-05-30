@@ -12,7 +12,8 @@ public class Usuario {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id_usuario;
 
-    private String nombre_usuario;
+    private String usuario;
+    private String contrasena;
     private String dni;
     private String email;
     private String telefono;
