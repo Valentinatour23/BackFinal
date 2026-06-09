@@ -1,7 +1,7 @@
 package com.samarana.back_samarana.entities;
 
 import jakarta.persistence.*;
-        import lombok.Data;
+import lombok.Data;
 
 @Entity
 @Data
