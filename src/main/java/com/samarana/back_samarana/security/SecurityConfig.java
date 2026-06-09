@@ -28,7 +28,7 @@ public class SecurityConfig {
                         .requestMatchers("/api/alojamientos/**").permitAll()
                         .requestMatchers("/api/reservas/**").permitAll()
 
-                        // Rutas completas para que Swagger y OpenAPI funcionen sin bloqueos
+                        // Rutas permitidas para Swagger / OpenAPI
                         .requestMatchers(
                                 "/v3/api-docs/**",
                                 "/v3/api-docs.yaml",
@@ -38,7 +38,7 @@ public class SecurityConfig {
                                 "/webjars/**"
                         ).permitAll()
 
-                        // Cualquier otra ruta requiere autenticación
+                        // Cualquier otra ruta requiere token
                         .anyRequest().authenticated()
                 )
                 .addFilterBefore(jwtFilter, UsernamePasswordAuthenticationFilter.class);
