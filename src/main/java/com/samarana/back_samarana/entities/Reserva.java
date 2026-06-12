@@ -16,6 +16,7 @@ public class Reserva {
     private LocalDate fecha_inicio;
     private LocalDate fecha_fin;
     private Integer cantidad_personas;
+    private Double total_tarifa;       //Agregamos este campo nuevo para calular el precio total
 
     @ManyToOne
     @JoinColumn(name = "id_alojamiento")
